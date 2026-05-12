@@ -1,5 +1,14 @@
 # @backstage-community/plugin-argocd-backend
 
+## 1.4.1
+
+### Patch Changes
+
+- d2cf455: Add example templates for ArgoCD plugin actions
+- 53f7107: Registered actions for ArgoCD application management: `argocd:find-applications`, `argocd:get-application`, `argocd:list-applications`, `argocd:get-revision-details`
+- Updated dependencies [1cc5891]
+  - @backstage-community/plugin-argocd-node@1.1.1
+
 ## 1.4.0
 
 ### Minor Changes

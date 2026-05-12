@@ -1,5 +1,11 @@
 # @backstage-community/plugin-argocd
 
+## 2.8.1
+
+### Patch Changes
+
+- 170f85d: Fix Jest 30 test compatibility by normalizing color style assertions in rollout status tests.
+
 ## 2.8.0
 
 ### Minor Changes
